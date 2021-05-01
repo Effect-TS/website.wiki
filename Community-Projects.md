@@ -4,5 +4,5 @@
 
 # Full-stack samples
 
-- https://github.com/rjdestigter/todomvc-fp
+- https://github.com/rjdestigter/todomvc-fp [legacy effect-ts]
 - https://github.com/patroza/effect-ts-demo-todo
