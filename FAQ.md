@@ -1,4 +1,4 @@
-## Should I use Effect or Sync
+## Should I use Effect or XPure/Sync
 
 - Do you prefer Performance? No
 - Do you require Stack Safety? Yes
