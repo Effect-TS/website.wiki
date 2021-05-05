@@ -27,4 +27,4 @@ Command Hover:
 
 You can then use e.g `impT` and auto complete it to `import * as T from "@effect-ts/core/Effect"`
 
-_Anyone any tips on making these portable and shared within a repo?_
+_Anyone any tips on making these portable and shared within a repo (so that they can also differ per Project, e.g for module augmentation)?_
