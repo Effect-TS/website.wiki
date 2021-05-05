@@ -11,6 +11,18 @@ VS Code ships with built-in Typescript, which often may be older than the one yo
 - See for example https://github.com/Effect-TS/core/blob/master/.vscode/common-imports.code-snippets
 You can then use e.g `+T` and auto complete it to `import * as T from "@effect-ts/core/Effect"`
 
+## Plugins
+
+
+### Linting and other editor configuration
+-    "dbaeumer.vscode-eslint"
+-    "editorconfig.editorconfig"
+
+### Testing
+
+-    "hbenl.vscode-test-explorer"
+-    "kavod-io.vscode-jest-test-adapter"
+
 # WebStorm
 
 ## Inspect reasonable type signatures
