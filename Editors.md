@@ -7,6 +7,6 @@
 # WebStorm
 
 To get reasonable type signatures, hold the CMD key (Mac) while hovering over the type.
-Standard Hover: ![Standard Hover](https://imgur.com/4gWMMMw)
+Standard Hover: ![Standard Hover](https://imgur.com/4gWMMMw.png)
 
-Command Hover: ![Command Hover](https://imgur.com/BEWNhu3)
+Command Hover: ![Command Hover](https://i.imgur.com/BEWNhu3.png)
