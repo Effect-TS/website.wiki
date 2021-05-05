@@ -1,8 +1,15 @@
 # VS Code
 
-- VS Code ships with built-in Typescript, which often may be older than the one you should or wish to use in your Project.
-  Make sure to select the projects' node_modules typescript version by opening a TS file, then on the right side down, clicking "Typescript" and then following the menus to select the project typescript version
+## Select the right Typescript Version
 
+VS Code ships with built-in Typescript, which often may be older than the one you should or wish to use in your Project.
+  Make sure to select the projects' node_modules typescript version by opening a TS file, then on the right side down, clicking "Typescript" and then following the menus to select the project typescript version.
+
+## Simplifying and sharing Imports
+
+- https://github.com/Effect-TS/core/tree/master/.vscode
+- See for example https://github.com/Effect-TS/core/blob/master/.vscode/common-imports.code-snippets
+You can then use e.g `+T` and auto complete it to `import * as T from "@effect-ts/core/Effect"`
 
 # WebStorm
 
@@ -13,3 +20,11 @@ Standard Hover:
 
 Command Hover:
 ![Command Hover](https://i.imgur.com/BEWNhu3.png)
+
+## Simplifying and sharing Imports
+
+![WebStorm sample](https://i.imgur.com/WCePvDy.png)
+
+You can then use e.g `impT` and auto complete it to `import * as T from "@effect-ts/core/Effect"`
+
+_Anyone any tips on making these portable and shared within a repo?_
