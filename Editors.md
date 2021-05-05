@@ -5,14 +5,13 @@
 VS Code ships with built-in Typescript, which often may be older than the one you should or wish to use in your Project.
   Make sure to select the projects' node_modules typescript version by opening a TS file, then on the right side down, clicking "Typescript" and then following the menus to select the project typescript version.
 
-## Simplifying and sharing Imports
+## Simplifying and sharing Imports and other Snippets
 
 - https://github.com/Effect-TS/core/tree/master/.vscode
 - See for example https://github.com/Effect-TS/core/blob/master/.vscode/common-imports.code-snippets
 You can then use e.g `+T` and auto complete it to `import * as T from "@effect-ts/core/Effect"`
 
 ## Plugins
-
 
 ### Linting and other editor configuration
 -    "dbaeumer.vscode-eslint"
