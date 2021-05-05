@@ -13,6 +13,8 @@ You can then use e.g `+T` and auto complete it to `import * as T from "@effect-t
 
 # WebStorm
 
+## Inspect reasonable type signatures
+
 To get reasonable type signatures, hold the CMD key (Mac) while hovering over the type.
 
 Standard Hover:
